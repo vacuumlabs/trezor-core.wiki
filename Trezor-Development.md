@@ -1,5 +1,3 @@
-Trezor Development
-
 The trezor is divided into multiple repositories:
 
 * trezor-core - this is firmware for Trezor T, also there is an emulator for that device
